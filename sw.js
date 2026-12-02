@@ -1,12 +1,14 @@
 /* Eenvoudige offline-cache voor Run Coach. Verhoog CACHE bij elke update. */
-const CACHE = "runcoach-jorne-vandorp-v1-kop-tr-d6-ct-ct2-ct3-ct4-flex-gv1";
+const CACHE = "runcoach-jorne-vandorp-v1-kop-tr-d6-ct-ct2-ct3-ct4-flex-r2";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css?v=d6-ct-ct2-ct3-ct4", "./decor.svg",
   "./app.js?v=1-kop-tr-ct-flex",
-  "./gevoel.css?v=gv1",
-  "./gevoel.js?v=gv1",
+  "./gevoel.css?v=gv2",
+  "./gevoel.js?v=gv2",
+  "./weekrapport.css?v=wr1",
+  "./weekrapport.js?v=wr1",
   "./coach.jpg",
   "./icon-192.png",
   "./icon-512.png",
