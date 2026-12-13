@@ -253,7 +253,7 @@ const PLAN = [
   { week: 16, dates: "8–14 feb", phase: "Fase 3 · Sterker en langer", tuneup: true, tuneupTag: "Testloop", raceLabel: "🎯 Testloop · halve marathon", raceSub: "21,1 km testloop · hoe snel ben je nu?", sessions: [
     d1({ zone: "duur", km: 8, title: "8 km met 4 versnellingen", goal: "Fris blijven", blocks: ["7,5 km rustig", "4× 20 sec soepel versnellen", "Geen zware benen in de gym deze week"] }),
     d2({ zone: "herstel", km: 6, title: "6 km heel rustig", goal: "Benen fris", blocks: ["6 km langzamer dan 6:45/km", "Minstens een dag tussen deze loop en je testloop"] }),
-    d3({ zone: "doel", km: 21.1, kind: "Testloop", title: "🎯 Halve marathon testloop", goal: "Hoe snel ben je nu?", why: "Deze testloop vertelt ons welk marathontempo bij je past. Loop hem als een echte race, of doe mee aan een halve marathon in de buurt. Je tijd bepaalt je plan: rond de 1:50 is sub-4 heel realistisch, rond de 1:40 komt 3:30 in beeld.", blocks: [
+    d3({ zone: "doel", km: 21.1, kind: "Testloop", title: "🎯 Halve marathon testloop", countdown: "halve marathon testloop", goal: "Hoe snel ben je nu?", why: "Deze testloop vertelt ons welk marathontempo bij je past. Loop hem als een echte race, of doe mee aan een halve marathon in de buurt. Je tijd bepaalt je plan: rond de 1:50 is sub-4 heel realistisch, rond de 1:40 komt 3:30 in beeld.", blocks: [
       "2 km rustig inlopen plus 3 versnellingen",
       "21,1 km zo vlot als je vandaag eerlijk kunt volhouden",
       "Start rond 5:20/km en versnel na 10 km als het goed voelt",
@@ -672,7 +672,7 @@ function raceTarget() {
 function raceInfo() {
   const { rs, date, allesGelopen } = raceTarget();
   const days = Math.round((new Date(date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
-  return { days: allesGelopen ? -1 : days, name: rs.title.replace(/^[^\p{L}\d]+/u, "").trim() };
+  return { days: allesGelopen ? -1 : days, name: rs.countdown || rs.title.replace(/^[^\p{L}\d]+/u, "").trim() };
 }
 
 const NL_DAG = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
